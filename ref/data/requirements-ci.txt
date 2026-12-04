@@ -1,5 +1,5 @@
 # CI dependencies of ref/data (daily_job.py / fetch_adsb.py), Linux x86_64, CPython 3.12. Exact pins + hashes.
-# Regenerate from a req.in holding numpy==2.5.4, requests==2.34.2, pyproj==3.8.0 (one per line):
+# Regenerate from a req.in holding numpy==2.5.5, requests==2.34.2, pyproj==3.8.0 (one per line):
 #   uv pip compile req.in --generate-hashes --python-version 3.12 --python-platform x86_64-manylinux_2_28
 #   -o ref/data/requirements-ci.txt
 # Install: python -m pip install --require-hashes --only-binary=:all: --no-deps -r ref/data/requirements-ci.txt
@@ -187,7 +187,7 @@ idna==3.20 \
     --hash=sha256:a7db850025b95ded1eae8a46181a1a6c56c92c96f0e2b005d9ff8dc0210cab44 \
     --hash=sha256:ab7ae7122974553370f0bdb919e1a960b2cd1bc1ef0276416d896db81c14582c
     # via requests
-numpy==2.5.4 \
+numpy==2.5.5 \
     --hash=sha256:067374eb538c34c745436365cf7b0112595c1d326f21ce4ff340f61230239fbb \
     --hash=sha256:0b4724a19de67bea8cfc4970798efa78bcbbe2ac2613cfac16721a42d44de2a5 \
     --hash=sha256:0f02a46e49cfb6c73bdb7aea1c0d3461dbae9aba613542b65f657cd3d17b9fab \
